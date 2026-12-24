@@ -1,0 +1,5 @@
+Horizon,Gain in AUC-ROC,"Interval, low","Interval, high",Conclusive,"Training - validation, before","Training - validation, after","FPR with noise, before","FPR with noise, after"
+1,0.251,-0.048,0.371,no,0.237,0.099,0.482,0.156
+7,0.181,0.072,0.253,yes,0.138,0.075,0.526,0.239
+14,0.09,0.046,0.13,yes,0.067,0.1,0.383,0.255
+30,0.062,0.019,0.105,yes,0.037,0.09,0.36,0.247

@@ -1,0 +1,33 @@
+Horizon,Tuned network against,Difference in AUC-ROC,95% CI,Conclusive
+1,DeepFireCNN (article),0.251,-0.048 to +0.371,no
+1,AdaBoost (Rubí),0.093,-0.025 to +0.158,no
+1,Random Forest (Rubí),0.002,-0.079 to +0.036,no
+1,Random Forest (Kondylatos),-0.036,-0.116 to -0.004,yes
+1,Logistic Regression (Rubí),-0.013,-0.060 to +0.023,no
+1,XGBoost (Kondylatos),-0.01,-0.047 to +0.029,no
+1,LSTM (Kondylatos),0.102,-0.091 to +0.194,no
+1,ConvLSTM (Kondylatos),0.011,-0.086 to +0.057,no
+7,DeepFireCNN (article),0.181,+0.072 to +0.253,yes
+7,AdaBoost (Rubí),0.148,+0.029 to +0.251,yes
+7,Random Forest (Rubí),0.066,+0.007 to +0.108,yes
+7,Random Forest (Kondylatos),0.088,+0.005 to +0.143,yes
+7,Logistic Regression (Rubí),0.024,-0.001 to +0.060,no
+7,XGBoost (Kondylatos),0.025,-0.002 to +0.049,no
+7,LSTM (Kondylatos),0.209,+0.034 to +0.305,yes
+7,ConvLSTM (Kondylatos),0.046,+0.010 to +0.076,yes
+14,DeepFireCNN (article),0.09,+0.046 to +0.130,yes
+14,AdaBoost (Rubí),0.05,+0.015 to +0.080,yes
+14,Random Forest (Rubí),0.07,+0.024 to +0.110,yes
+14,Random Forest (Kondylatos),0.051,+0.003 to +0.095,yes
+14,Logistic Regression (Rubí),0.039,+0.018 to +0.065,yes
+14,XGBoost (Kondylatos),0.039,+0.014 to +0.062,yes
+14,LSTM (Kondylatos),0.083,+0.027 to +0.119,yes
+14,ConvLSTM (Kondylatos),0.025,+0.001 to +0.051,yes
+30,DeepFireCNN (article),0.062,+0.019 to +0.105,yes
+30,AdaBoost (Rubí),0.14,+0.054 to +0.230,yes
+30,Random Forest (Rubí),0.121,+0.048 to +0.173,yes
+30,Random Forest (Kondylatos),0.072,+0.013 to +0.119,yes
+30,Logistic Regression (Rubí),0.041,+0.022 to +0.065,yes
+30,XGBoost (Kondylatos),0.056,+0.025 to +0.088,yes
+30,LSTM (Kondylatos),0.105,+0.037 to +0.148,yes
+30,ConvLSTM (Kondylatos),0.022,+0.005 to +0.045,yes

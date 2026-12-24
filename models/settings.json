@@ -1,0 +1,21 @@
+{
+  "lr": 0.0001,
+  "dropout": 0.5,
+  "weight_decay": 0.01,
+  "epochs": 30,
+  "step_size": 15,
+  "gamma": 0.1,
+  "batch_size": 32,
+  "fire_weight": 300.0,
+  "seed": 42,
+  "training_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "normalization": "global",
+  "origin": "Option 3 of test_training_settings.py, from Kondylatos et al. (2022), Text S2, https://doi.org/10.1029/2022GL099368"
+}

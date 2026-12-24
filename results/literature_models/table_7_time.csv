@@ -1,0 +1,10 @@
+Model,median,min,max,count
+XGBoost (Kondylatos),0.03,0.02,0.05,12
+Random Forest (Rubí),0.07,0.02,0.1,12
+Random Forest (Kondylatos),0.08,0.02,0.1,12
+Logistic Regression (Rubí),0.09,0.06,0.09,4
+DeepFireCNN (tuned),1.81,1.8,1.83,3
+LSTM (Kondylatos),1.92,0.6,2.31,12
+DeepFireCNN (trained again),3.02,2.99,3.03,12
+ConvLSTM (Kondylatos),7.87,7.85,8.16,12
+AdaBoost (Rubí),58.84,18.55,66.55,4
